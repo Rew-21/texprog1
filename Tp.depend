@@ -1,0 +1,85 @@
+# depslib dependency file v1.0
+1766538473 source:f:\cb\tp\base.cpp
+	"Base.h"
+	<iostream>
+
+1766542216 f:\cb\tp\base.h
+	<fstream>
+	<string>
+
+1766538572 source:f:\cb\tp\fantasywriter.cpp
+	"FantasyWriter.h"
+	"exceptions.h"
+	<iostream>
+	<cstring>
+
+1766538548 f:\cb\tp\fantasywriter.h
+	"Base.h"
+	<string>
+
+1766538482 f:\cb\tp\exceptions.h
+	<exception>
+	<string>
+
+1766539289 source:f:\cb\tp\keeper.cpp
+	"Keeper.h"
+	"Poet.h"
+	"Novelist.h"
+	"FantasyWriter.h"
+	"exceptions.h"
+	<iostream>
+	<fstream>
+	<cstring>
+	"utils.h"
+
+1766539281 f:\cb\tp\keeper.h
+	"Base.h"
+	<fstream>
+
+1766538493 f:\cb\tp\poet.h
+	"Base.h"
+	<string>
+
+1766538513 f:\cb\tp\novelist.h
+	"Base.h"
+	<string>
+
+1766538532 source:f:\cb\tp\novelist.cpp
+	"Novelist.h"
+	"exceptions.h"
+	<iostream>
+	<cstring>
+
+1766538501 source:f:\cb\tp\poet.cpp
+	"Poet.h"
+	"exceptions.h"
+	<iostream>
+	<cstring>
+	<cctype>
+
+1766539231 f:\cb\tp\utils.h
+	<iostream>
+	<limits>
+
+1766539329 source:f:\cb\tp\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<windows.h>
+	<locale>
+	<limits>
+	<cstdlib>
+	"Base.h"
+	"Poet.h"
+	"Novelist.h"
+	"FantasyWriter.h"
+	"Keeper.h"
+	"exceptions.h"
+	"utils.h"
+
+1766539239 source:f:\cb\tp\utils.cpp
+	"utils.h"
+	<windows.h>
+	<locale>
+	<cstdlib>
+
